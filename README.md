@@ -20,7 +20,10 @@ If you wish to use the automated API integration feature to pull your reports di
 2. Create or select a Google Cloud Project.
 3. Navigate to **APIs & Services > Library** via the hamburger menu.
 4. Search for the **Campaign Manager 360 API** and click **Enable**.
-5. Navigate to **APIs & Services > OAuth consent screen**. Select **Internal** or **External** depending on your organization's setup, and fill in the basic mandatory fields (App name, support emails). No special scopes need to be added manually here—just proceed and finish the wizard.
+5. Navigate to **APIs & Services > OAuth consent screen**. 
+   - Select **Internal** or **External** depending on your Google Workspace setup. 
+   - Fill in the required fields (App name, support emails). You can skip the "Scopes" section completely.
+   - **CRITICAL STEP (If External)**: In the 'Test users' step, make sure to add the Google account email you will be using to authenticate with Campaign Manager 360. If you don't add your email here, Google will block your login attempt later.
 6. Navigate to **APIs & Services > Credentials**.
 7. Click **+ CREATE CREDENTIALS** at the top and select **OAuth client ID**.
 8. Under 'Application type', select **Desktop app**. Give it a descriptive name and click **Create**.
