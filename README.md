@@ -11,8 +11,7 @@ An automated, data-driven dashboard that analyzes Path To Conversion (P2C) repor
 
 ## Prerequisites
 - **Python 3.8+**
-- A Google Cloud Project with the **CM360 Reporting API** (`dfareporting`) enabled.
-- OAuth 2.0 Client credentials downloaded as `client_secrets.json`.
+- (Optional) A Google Cloud Project with the **CM360 Reporting API** (`dfareporting`) enabled and OAuth 2.0 Client credentials downloaded as `client_secrets.json`. **This is only required if you want the app to automatically pull reports from the API.** If you prefer to manually upload CSV exports in the dashboard, no API configuration is needed!
 
 ## Quick Setup
 
