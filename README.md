@@ -13,6 +13,20 @@ An automated, data-driven dashboard that analyzes Path To Conversion (P2C) repor
 - **Python 3.8+**
 - (Optional) A Google Cloud Project with the **CM360 Reporting API** (`dfareporting`) enabled and OAuth 2.0 Client credentials downloaded as `client_secrets.json`. **This is only required if you want the app to automatically pull reports from the API.** If you prefer to manually upload CSV exports in the dashboard, no API configuration is needed!
 
+## How to Set Up the CM360 API (Optional)
+
+If you wish to use the automated API integration feature to pull your reports directly, you will need to provide your own OAuth 2.0 Client credentials:
+1. Go to the [Google Cloud Console](https://console.cloud.google.com/).
+2. Create or select a Google Cloud Project.
+3. Navigate to **APIs & Services > Library** via the hamburger menu.
+4. Search for the **Campaign Manager 360 API** and click **Enable**.
+5. Navigate to **APIs & Services > OAuth consent screen**. Select **Internal** or **External** depending on your organization's setup, and fill in the basic mandatory fields (App name, support emails). No special scopes need to be added manually here—just proceed and finish the wizard.
+6. Navigate to **APIs & Services > Credentials**.
+7. Click **+ CREATE CREDENTIALS** at the top and select **OAuth client ID**.
+8. Under 'Application type', select **Desktop app**. Give it a descriptive name and click **Create**.
+9. In the success popup (or back in your Credentials list), click the **Download JSON** button.
+10. Move this downloaded file into the root folder of this project and rename it exactly to `client_secrets.json`.
+
 ## Quick Setup
 
 1. **Clone the repository** (or download the files).
@@ -26,8 +40,7 @@ An automated, data-driven dashboard that analyzes Path To Conversion (P2C) repor
    pip install -r requirements.txt
    ```
 4. **Configure your API Credentials:**
-   Place your `client_secrets.json` file in the root directory. This contains your OAuth client ID and client secret.
-
+   Place your newly generated `client_secrets.json` file in the root directory (so it sits right next to `app.py`).
 ## Usage
 
 ### 1. Interactive Dashboard (Streamlit)
